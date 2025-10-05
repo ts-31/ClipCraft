@@ -26,7 +26,7 @@ app = FastAPI(title="TailorTube - Highlights API (hackathon MVP)")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # your frontend origin
+    allow_origins=["https://clipcraft-1.onrender.com/"],  # your frontend origin
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
