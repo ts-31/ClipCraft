@@ -1,0 +1,72 @@
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pycache/
+*.so
+*.egg
+*.egg-info/
+*.dist-info/
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# -----------------------
+# IDE / Editor
+# -----------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -----------------------
+# OS files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# Logs
+# -----------------------
+*.log
+
+# -----------------------
+# FastAPI / Project Data
+# -----------------------
+# Uploaded videos
+video/
+# Split chunks
+video/split/
+# Generated highlights
+highlights/
+
+# -----------------------
+# Environment / Secrets
+# -----------------------
+.env
+.env.local
+.env.*.local
+
+# -----------------------
+# Python bytecode
+# -----------------------
+*.pyc
+
+# -----------------------
+# Jupyter / Notebook
+# -----------------------
+.ipynb_checkpoints/
+
+# -----------------------
+# Misc
+# -----------------------
+*.bak
+*.tmp
+*.swp
